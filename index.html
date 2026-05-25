@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EduPuzzle Kids – Privacy Policy. Learn how we protect children's privacy in our educational puzzle app." />
+  <title>Privacy Policy – EduPuzzle Kids</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #6c3fe8;
+      --primary-light: #8b5cf6;
+      --accent: #f59e0b;
+      --bg: #0f0c1e;
+      --surface: #1a1530;
+      --surface2: #231d40;
+      --text: #e8e4f8;
+      --text-muted: #a09cc0;
+      --border: #2e2650;
+      --radius: 16px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: linear-gradient(135deg, #1a0a3c 0%, #2d1060 50%, #1a0a3c 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 48px 24px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 30% 0%, rgba(108,63,232,0.35) 0%, transparent 60%),
+                  radial-gradient(ellipse at 70% 100%, rgba(245,158,11,0.15) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .header-emoji { font-size: 56px; display: block; margin-bottom: 12px; animation: float 3s ease-in-out infinite; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-8px); }
+    }
+
+    header h1 {
+      font-size: clamp(1.8rem, 5vw, 2.8rem);
+      font-weight: 800;
+      background: linear-gradient(135deg, #c4b5fd, #f59e0b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    /* ── LAYOUT ── */
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    /* ── ALERT BOX ── */
+    .alert-child {
+      background: linear-gradient(135deg, rgba(108,63,232,0.2), rgba(245,158,11,0.1));
+      border: 1px solid rgba(108,63,232,0.4);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 40px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .alert-child .icon { font-size: 28px; flex-shrink: 0; margin-top: 2px; }
+    .alert-child p { font-size: 0.95rem; color: #d4c8ff; font-weight: 600; }
+
+    /* ── SECTIONS ── */
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      transition: border-color 0.2s;
+    }
+    section:hover { border-color: rgba(108,63,232,0.5); }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .section-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: #d4c8ff;
+    }
+
+    p { font-size: 0.95rem; color: var(--text-muted); margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      margin: 8px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    ul li {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      padding-left: 24px;
+      position: relative;
+    }
+    ul li::before {
+      content: '✦';
+      position: absolute;
+      left: 0;
+      color: var(--primary-light);
+      font-size: 0.7rem;
+      top: 4px;
+    }
+
+    strong { color: var(--text); font-weight: 700; }
+
+    /* ── HIGHLIGHT BOX ── */
+    .highlight {
+      background: var(--surface2);
+      border-left: 3px solid var(--primary);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-top: 12px;
+      font-size: 0.9rem;
+      color: #c4b5fd;
+      font-weight: 600;
+    }
+
+    /* ── CONTACT ── */
+    .contact-card {
+      background: linear-gradient(135deg, rgba(108,63,232,0.15), rgba(139,92,246,0.08));
+      border: 1px solid rgba(108,63,232,0.35);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .contact-card h2 { justify-content: center; font-size: 1.3rem; margin-bottom: 10px; }
+    .contact-card p { color: var(--text-muted); margin-bottom: 16px; }
+    .email-link {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: white;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 10px 24px;
+      border-radius: 100px;
+      text-decoration: none;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .email-link:hover { opacity: 0.85; transform: translateY(-2px); }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--primary-light); text-decoration: none; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      section { padding: 20px 18px; }
+      header { padding: 36px 18px 30px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <span class="header-emoji">🧩</span>
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">EduPuzzle Kids &nbsp;·&nbsp; Last updated: May 25, 2025</p>
+</header>
+
+<main>
+
+  <div class="alert-child">
+    <span class="icon">👶</span>
+    <p>EduPuzzle Kids is designed for children. We take privacy very seriously and <strong>do not collect, store, or share any personal data</strong> from children or parents.</p>
+  </div>
+
+  <!-- 1. Introduction -->
+  <section>
+    <div class="section-header">
+      <div class="section-icon">📋</div>
+      <h2>1. Introduction</h2>
+    </div>
+    <p>This Privacy Policy describes how EduPuzzle Kids ("we", "us", or "our") handles information in connection with our mobile application ("App") available on Google Play.</p>
+    <p>By using the App, you agree to the practices described in this policy. If you do not agree, please do not use the App.</p>
+  </section>
+
+  <!-- 2. Information We Do NOT Collect -->
+  <section>
+    <div class="section-header">
+      <div class="section-icon">🚫</div>
+      <h2>2. Information We Do NOT Collect</h2>
+    </div>
+    <p>Our App is designed to work <strong>entirely offline</strong> after installation. We do <strong>not</strong> collect:</p>
+    <ul>
+      <li>Names, email addresses, or any contact information</li>
+      <li>Device identifiers or advertising IDs</li>
+      <li>Location data (GPS or network-based)</li>
+      <li>Photos, camera or microphone access</li>
+      <li>Usage analytics or behavioral data</li>
+      <li>Any information from children under 13</li>
+    </ul>
+  </section>
+
+  <!-- 3. Permissions -->
+  <section>
+    <div class="section-header">
+      <div class="section-icon">🔐</div>
+      <h2>3. App Permissions</h2>
+    </div>
+    <p>The App may request the following device permissions:</p>
+    <ul>
+      <li><strong>Internet</strong> – only for optional content updates or in-app purchases via RevenueCat. No personal data is transmitted.</li>
+      <li><strong>Billing</strong> – to process in-app purchases (e.g., unlocking content). Payments are handled entirely by Google Play and RevenueCat. We do not see or store payment details.</li>
+    </ul>
+    <div class="highlight">
+      ℹ️ All educational content (puzzles, sounds, images) is stored locally on your device after installation.
+    </div>
+  </section>
+
+  <!-- 4. In-App Purchases -->
+  <section>
+    <div class="section-header">
+      <div class="section-icon">💳</div>
+      <h2>4. In-App Purchases</h2>
+    </div>
+    <p>The App offers optional in-app purchases to unlock additional content. All transactions are processed securely through <strong>Google Play Billing</strong> and <strong>RevenueCat</strong>. We never receive or store your credit card or payment information.</p>
+    <p>RevenueCat may collect anonymized purchase receipts to validate subscriptions or one-time purchases. Please review RevenueCat's privacy policy at <a href="https://www.revenuecat.com/privacy" style="color:#a78bfa">revenuecat.com/privacy</a> for details.</p>
+  </section>
+
+  <!-- 5. Children's Privacy -->
+  <section>
+    <div class="section-header">
+      <div class="section-icon">🛡️</div>
+      <h2>5. Children's Privacy (COPPA / GDPR-K)</h2>
+    </div>
+    <p>EduPuzzle Kids is intended for children under 13. In compliance with the <strong>Children's Online Privacy Protection Act (COPPA)</strong> and <strong>GDPR for children</strong>:</p>
+    <ul>
+      <li>We do not knowingly collect personal information from children</li>
+      <li>We do not display behavioral advertising</li>
+      <li>We do not link to external websites within the App without a Parental Gate</li>
+      <li>We do not allow children to share information publicly</li>
+    </ul>
+    <p>If you believe we have inadvertently collected information about your child, please contact us immediately at the email below and we will delete it promptly.</p>
+  </section>
+
+  <!-- 6. Third-Party Services -->
+  <section>
+    <div class="section-header">
+      <div class="section-icon">🔗</div>
+      <h2>6. Third-Party Services</h2>
+    </div>
+    <p>The App integrates with the following third-party service:</p>
+    <ul>
+      <li><strong>RevenueCat</strong> – subscription and purchase management. See their policy at <a href="https://www.revenuecat.com/privacy" style="color:#a78bfa">revenuecat.com/privacy</a>.</li>
+    </ul>
+    <p>We do not use Google Analytics, Firebase, Facebook SDK, or any advertising networks.</p>
+  </section>
+
+  <!-- 7. Data Security -->
+  <section>
+    <div class="section-header">
+      <div class="section-icon">🔒</div>
+      <h2>7. Data Security</h2>
+    </div>
+    <p>Since we do not collect personal data, there is no personal data stored on our servers. All app data (game progress, settings) is stored <strong>locally on your device</strong> and is never transmitted to us.</p>
+  </section>
+
+  <!-- 8. Changes -->
+  <section>
+    <div class="section-header">
+      <div class="section-icon">📝</div>
+      <h2>8. Changes to This Policy</h2>
+    </div>
+    <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated "Last updated" date. We encourage you to review this policy periodically.</p>
+    <p>Continued use of the App after changes are posted constitutes your acceptance of the updated policy.</p>
+  </section>
+
+  <!-- 9. Contact -->
+  <div class="contact-card">
+    <h2>📬 Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us:</p>
+    <a class="email-link" href="mailto:edupuzzlekids@gmail.com">edupuzzlekids@gmail.com</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2025 EduPuzzle Kids. All rights reserved.</p>
+  <p style="margin-top:6px">This privacy policy is publicly available and not password protected.</p>
+</footer>
+
+</body>
+</html>
